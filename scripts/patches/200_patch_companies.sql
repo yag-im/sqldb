@@ -57,3 +57,5 @@ INSERT INTO games.companies(id, name) VALUES (1000050,'APTE, Inc.');
 --INSERT INTO games.companies(id, name) VALUES (73751, 'Encyclopaedia Britannica');
 INSERT INTO games.companies(id, name) VALUES (1000051,'DiAmar Interactive Corp.');
 INSERT INTO games.companies(id, name) VALUES (1000052,'Cambrix Publishing');
+INSERT INTO games.companies(id, name) VALUES (1000053,'Hyper-Quest, Inc.');
+INSERT INTO games.companies(id, name) VALUES (1000054,'Ransom Publishing');

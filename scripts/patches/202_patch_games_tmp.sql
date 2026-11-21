@@ -5280,7 +5280,7 @@ INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, ge
      '{}',
      '',
      '',
-     '{31}',
+     '{1000000}',
      '[
        {"company": 1000052, "developer": false, "porting": false, "publisher": true, "supporting": false}
      ]',
@@ -5289,5 +5289,95 @@ INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, ge
      null,
      null,
      '{"id": 1000291, "slug": "mind-of-a-killer", "similar_ids": []}',
+     '{}'
+    );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000292,
+     'Little People Farm',
+     '{}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 1019, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{13}',
+     '{"cover": {"image_id": "01a1e766-89d9-7e8b-a7e5-36dc7d4c9dd9"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000292, "slug": "little-people-farm", "similar_ids": []}',
+     '{}'
+    );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000293,
+     'Jag kan stava',
+     '{}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 21799, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{6}',
+     '{"cover": {"image_id": "01a1fa9d-e93f-7112-82f7-dfda3e0c29b6"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000293, "slug": "jag-kan-stava", "similar_ids": []}',
+     '{}'
+    );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000294,
+     'Highlights Interactive: Fun with a Purpose',
+     '{}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 22213, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{6}',
+     '{"cover": {"image_id": "01a1fbfc-d68d-714e-bf2e-e312cc7924a7"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000294, "slug": "highlights-interactive-fun-with-a-purpose", "similar_ids": []}',
+     '{}'
+    );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000295,
+     'Little Monsters: Curious Calvin in The Treasure of Bulstrode Castle',
+     '{}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 1000054, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{6}',
+     '{"cover": {"image_id": "01a1ff2e-e66e-752a-aa7c-1f4082610ca0"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000295, "slug": "little-monsters-curious-calvin-in-the-treasure-of-bulstrode-castle", "similar_ids": []}',
+     '{}'
+    );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000296,
+     'USA Explorer',
+     '{}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 32109, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{6}',
+     '{"cover": {"image_id": "01a1ff51-3099-7b44-90ad-40e745492f2e"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000296, "slug": "usa-explorer", "similar_ids": []}',
      '{}'
     );
