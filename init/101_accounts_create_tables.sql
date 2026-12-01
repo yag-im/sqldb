@@ -1,4 +1,5 @@
 \c yag;
+SET ROLE yag;
 
 CREATE TABLE accounts.users
 (

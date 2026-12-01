@@ -6,13 +6,12 @@
 
 Create `secrets.env` file in the project directory (where .evn file resides):
 
-    ACCOUNTSVC_PASSWORD=***VALUE***
-    APPSVC_PASSWORD=***VALUE***
-    AUTHSVC_PASSWORD=***VALUE***
-    JUKEBOXSVC_PASSWORD=***VALUE***
-    PORTSVC_PASSWORD=***VALUE***
     POSTGRES_PASSWORD=***VALUE***
-    SESSIONSVC_PASSWORD=***VALUE***
+    YAG_PASSWORD=***VALUE***
+
+`YAG_PASSWORD` is the password of the `yag` user (`YAG_USER` in `.env`). This single user is used by all services and
+owns the `yag` DB, its schemas and all objects in it, so no extra grants are needed. `postgres` is only used for
+administrative tasks (dump/restore, releases, extensions).
 
 Create scripts/env/{env}/secrets.env files:
 
@@ -82,4 +81,13 @@ Using UUIDs might be a viable path forward, but URLs will look ugly.
     ./update.sh
     kubectl scale sts sqldb-stateful-set -n default --replicas=1
 
-Now run dump_db/restore_db from scripts
+Now run dump_db/restore_db from scripts.
+
+Dumps are data-only, so restoring them doesn't change ownership: all objects remain owned by `yag` (as created by the
+init scripts). Restore must be run as `postgres` (`DB_USERNAME`), since `--disable-triggers` requires superuser.
+
+### Releases
+
+Release scripts in `releases/` are run as `postgres`. Objects created by them must be owned by `yag`, so start such
+scripts with `SET ROLE yag;` (or `ALTER ... OWNER TO yag` afterwards).
+

@@ -1,4 +1,5 @@
 \c yag;
+SET ROLE yag;
 
 -- normalized region names (dedicated and cloud instances use different region names in OVH)
 CREATE TYPE cluster.region AS ENUM ('us-west-1', 'us-east-1');

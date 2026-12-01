@@ -1,4 +1,5 @@
 \c yag;
+SET ROLE yag;
 
 CREATE TYPE sessions.session_status AS ENUM ('pending', 'active', 'paused', 'closed');
 

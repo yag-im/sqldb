@@ -5381,3 +5381,39 @@ INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, ge
      '{"id": 1000296, "slug": "usa-explorer", "similar_ids": []}',
      '{}'
     );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000297,
+     'Talriket: Snövit - En Räknesaga',
+     '{}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 1000055, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{6}',
+     '{"cover": {"image_id": "01a2255a-5ad8-732d-a572-7c232c112a52"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000297, "slug": "talriket-snovit-en-raknesaga", "similar_ids": []}',
+     '{}'
+    );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000298,
+     'P. B. Bear''s Birthday Party',
+     '{}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 4090, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{6}',
+     '{"cover": {"image_id": "01a22fa2-0b38-7031-8b16-cffab73f4f58"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000298, "slug": "p-b-bears-birthday-party", "similar_ids": []}',
+     '{}'
+    );
