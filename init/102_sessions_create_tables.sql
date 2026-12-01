@@ -14,6 +14,10 @@ CREATE TABLE sessions.sessions
     ws_conn          JSONB                   NOT NULL -- id, consumer_id, producer_id
 );
 
+CREATE UNIQUE INDEX sessions_container_node_core_key
+    ON sessions.sessions ((container->>'node_id'), ((container->'cpuset_cpus'->>0)::int))
+    WHERE container IS NOT NULL;
+
 CREATE TABLE sessions.sessions_logs
 (
     id               BIGSERIAL PRIMARY KEY   NOT NULL,
