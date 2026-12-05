@@ -5417,3 +5417,75 @@ INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, ge
      '{"id": 1000298, "slug": "p-b-bears-birthday-party", "similar_ids": []}',
      '{}'
     );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000299,
+     'Teaching-you: French & Spanish For Children',
+     '{}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 1000056, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{6}',
+     '{"cover": {"image_id": "01a23006-bc83-7e07-8d80-6d060d4a3a8c"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000299, "slug": "teaching-you-french-and-spanish-for-children", "similar_ids": []}',
+     '{}'
+    );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000300,
+     'Radio Addition with Mike and Spike',
+     '{"Super Radio Addition with Mike and Spike"}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 37963, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{6}',
+     '{"cover": {"image_id": "01a23510-ba4b-76e4-b8d4-e4b238ef94d5"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000300, "slug": "radio-addition-with-mike-and-spike", "similar_ids": []}',
+     '{}'
+    );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000301,
+     'Shades & JB''s Colors and Shapes Workshop',
+     '{}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 32427, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{6}',
+     '{"cover": {"image_id": "01a239d1-29fd-77a0-8758-32fbbd04621c"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000301, "slug": "shades-and-jb-s-colors-and-shapes-workshop", "similar_ids": []}',
+     '{}'
+    );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000302,
+     'Bonniers Barnfavoriter: Barnens djurlexikon',
+     '{}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 1000057, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{6}',
+     '{"cover": {"image_id": "01a24455-357c-74f1-b378-75057bcfe97b"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000302, "slug": "bonniers-barnfavoriter-barnens-djurlexikon", "similar_ids": []}',
+     '{}'
+    );
