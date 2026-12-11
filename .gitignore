@@ -1,4 +1,6 @@
+.agents/
 .idea/
 .vscode/
+consoles/
 
 secrets.env

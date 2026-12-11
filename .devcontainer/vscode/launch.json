@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    // "node-terminal" is used only as a generic "run a command in a terminal" launcher; stopping the session kills it.
+    "configurations": [
+        {
+            "name": "sqldb: local (make docker-run)",
+            "type": "node-terminal",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "command": "make docker-run",
+            // stopping the session only detaches the docker CLI (TTY mode), so stop the container explicitly
+            "postDebugTask": "sqldb: stop local"
+        }
+    ]
+}

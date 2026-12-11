@@ -2,6 +2,22 @@
 
 ## Development
 
+### Devcontainer
+
+Open the project in VS Code and run "Dev Containers: Reopen in Container". The container ships the PostgreSQL 16
+client tools (`psql`, `pg_dump`, `pg_restore`) used by `scripts/` and the official Microsoft PostgreSQL extension
+(`ms-ossdata.vscode-pgsql`). Files in `.devcontainer/vscode/` are copied into `.vscode/` on container creation:
+
+- launch config `sqldb: local (make docker-run)` runs the local DB (stopping the session stops `yag-sqldb`);
+- connection profiles `local` (`localhost:5432`) and `prod` (`sqldb:5432` through the extension's built-in SSH tunnel
+  via `infra@bastion.yag.im:2207`, key `~/.ssh/id_ed25519`), both as `postgres`.
+
+`make docker-build` / `make docker-run` work both on the host and inside the devcontainer: the container uses the
+host's docker daemon (docker-outside-of-docker), so the DB container `yag-sqldb` is a sibling on the host and
+`$HOST_DATA_DIR` (set by the devcontainer) is used for its `pgdata` bind mount. The devcontainer uses host networking,
+so the DB is reachable at `localhost:5432`. `~/yag/data` and `~/.ssh` are mounted from the host for pgdata, dumps,
+scraper CSVs and bastion access.
+
 ### Prerequisite
 
 Create `secrets.env` file in the project directory (where .evn file resides):

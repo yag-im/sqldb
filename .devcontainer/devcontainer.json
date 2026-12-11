@@ -1,0 +1,54 @@
+{
+    "name": "yag-sqldb",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "features": {
+        // Docker CLI talking to the host daemon (for make docker-build/docker-run).
+        // Debian 13 (trixie) has no moby-* packages, so install upstream Docker CE (moby=false).
+        "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {
+            "moby": false
+        }
+    },
+    // The host daemon resolves "docker run -v" sources on the host, so the Makefile mounts pgdata from this
+    // host path instead of DATA_DIR (which expands to /home/vscode/... in here).
+    "containerEnv": {
+        "HOST_DATA_DIR": "${localEnv:HOME}${localEnv:USERPROFILE}/yag/data/sqldb"
+    },
+    // "yag-sqldb" is taken by the DB server container (make docker-run).
+    // "--network host" lets psql/scripts reach the local DB on localhost:5432 and use the bastion SSH tunnels as-is.
+    "runArgs": [
+        "--name=yag-sqldb-dev",
+        "--network",
+        "host"
+    ],
+    "postCreateCommand": "bash .devcontainer/post-create.sh",
+    "remoteUser": "vscode",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-ossdata.vscode-pgsql",
+                "eamodio.gitlens"
+            ]
+        }
+    },
+    "mounts": [
+        {
+            "source": "${localEnv:HOME}${localEnv:USERPROFILE}/.ssh",
+            "target": "/home/vscode/.ssh",
+            "type": "bind"
+        },
+        // DB dumps (DATA_DIR) and scraper CSVs read by scripts/update_tables.sh
+        {
+            "source": "${localEnv:HOME}${localEnv:USERPROFILE}/yag/data",
+            "target": "/home/vscode/yag/data",
+            "type": "bind"
+        },
+        // shared OpenSpec store
+        {
+            "source": "${localWorkspaceFolder}/../specs",
+            "target": "/workspaces/specs",
+            "type": "bind"
+        }
+    ]
+}

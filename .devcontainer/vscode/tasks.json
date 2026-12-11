@@ -1,0 +1,14 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "sqldb: stop local",
+            "type": "shell",
+            "command": "docker stop yag-sqldb >/dev/null 2>&1 || true",
+            "presentation": {
+                "reveal": "silent"
+            },
+            "problemMatcher": []
+        }
+    ]
+}

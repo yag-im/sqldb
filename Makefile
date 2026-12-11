@@ -7,7 +7,10 @@ export
 APP_NAME := sqldb
 DOCKER_IMAGE_TAG := $(APP_NAME):dev
 LISTEN_PORT := 5432
-HOST_PGDATA_DIR := $(DATA_DIR)/pgdata
+# DATA_DIR as seen by the docker daemon; differs from DATA_DIR when running inside the devcontainer
+HOST_DATA_DIR ?= $(DATA_DIR)
+LOCAL_PGDATA_DIR := $(DATA_DIR)/pgdata
+HOST_PGDATA_DIR := $(HOST_DATA_DIR)/pgdata
 PGDATA_DIR := /var/lib/postgresql/data
 
 .PHONY: help
@@ -35,5 +38,5 @@ docker-build: ## Build docker image
 
 .PHONY: clean
 clean: ## Clean DB data
-	sudo rm -rf $(HOST_PGDATA_DIR)
-	mkdir -p $(HOST_PGDATA_DIR)
+	sudo rm -rf $(LOCAL_PGDATA_DIR)
+	mkdir -p $(LOCAL_PGDATA_DIR)

@@ -1,0 +1,35 @@
+{
+    "window.title": "${dirty}yag${separator}${rootName}",
+    // ms-ossdata.vscode-pgsql; DB passwords are prompted on first connect and kept in VS Code secret storage.
+    "pgsql.connections": [
+        {
+            // start with the "sqldb: local (make docker-run)" launch config
+            "profileName": "local",
+            "server": "localhost",
+            "port": "5432",
+            "database": "yag",
+            "user": "postgres",
+            "authenticationType": "SqlLogin",
+            "password": "",
+            "emptyPasswordInput": false
+        },
+        {
+            // the extension's own SSH tunnel (Advanced > SSH Tunnel); server/port are resolved on the bastion
+            "profileName": "prod",
+            "server": "sqldb",
+            "port": "5432",
+            "database": "yag",
+            "user": "postgres",
+            "authenticationType": "SqlLogin",
+            "password": "",
+            "emptyPasswordInput": false,
+            "sshEnabled": true,
+            "sshHost": "bastion.yag.im",
+            "sshPort": 2207,
+            "sshUsername": "infra",
+            "sshAuthenticationType": "publicKey",
+            // ~/.ssh is bind-mounted from the host; the extension does not read ~/.ssh/config
+            "sshKeyfile": "/home/vscode/.ssh/id_ed25519"
+        }
+    ]
+}

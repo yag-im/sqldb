@@ -5489,3 +5489,57 @@ INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, ge
      '{"id": 1000302, "slug": "bonniers-barnfavoriter-barnens-djurlexikon", "similar_ids": []}',
      '{}'
     );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000303,
+     'Paddy: Skolstarten - Lär dig stava',
+     '{}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 21814, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{6}',
+     '{"cover": {"image_id": "01a25ddf-71e1-7d61-870c-2c3e0db9ce7a"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000303, "slug": "paddy-skolstarten-lar-dig-stava", "similar_ids": []}',
+     '{}'
+    );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000304,
+     'En resa i naturens värld',
+     '{}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 21814, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{6}',
+     '{"cover": {"image_id": "01a25dfa-df79-7e06-a95c-0bc6991e0d24"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000304, "slug": "en-resa-i-naturens-varld", "similar_ids": []}',
+     '{}'
+    );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000305,
+     'Highlights: Hidden Pictures Workshop',
+     '{}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 22173, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{6}',
+     '{"cover": {"image_id": "01a26357-6117-7dd1-a9e8-cf2958649b5a"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000305, "slug": "highlights-hidden-pictures-workshop", "similar_ids": []}',
+     '{}'
+    );
