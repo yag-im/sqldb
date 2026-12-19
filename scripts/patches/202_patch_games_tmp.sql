@@ -5543,3 +5543,39 @@ INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, ge
      '{"id": 1000305, "slug": "highlights-hidden-pictures-workshop", "similar_ids": []}',
      '{}'
     );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000306,
+     'Free Willy: Activity Center',
+     '{}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 15516, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{6}',
+     '{"cover": {"image_id": "01a27ce5-34fd-7650-ae8a-f623da9e80ff"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000306, "slug": "free-willy-activity-center", "similar_ids": []}',
+     '{}'
+    );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000307,
+     'Trodde Du Ja!',
+     '{}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 52070, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{6}',
+     '{"cover": {"image_id": "01a27d02-d0b8-71b3-838f-304ef85ac68c"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000307, "slug": "trodde-du-ja", "similar_ids": []}',
+     '{}'
+    );
