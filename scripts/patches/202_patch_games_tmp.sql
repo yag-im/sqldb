@@ -5579,3 +5579,57 @@ INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, ge
      '{"id": 1000307, "slug": "trodde-du-ja", "similar_ids": []}',
      '{}'
     );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000308,
+     'Guardians of the Greenwood',
+     '{}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 34002, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{6}',
+     '{"cover": {"image_id": "01a29c50-71df-7765-840d-e07f8b21c5a1"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000308, "slug": "guardians-of-the-greenwood", "similar_ids": []}',
+     '{}'
+    );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000309,
+     'Discovering Shakesphere',
+     '{}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 38859, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{6}',
+     '{"cover": {"image_id": "01a2a544-e8e3-7936-8359-68845f8bc5cb"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000309, "slug": "discovering-shakesphere", "similar_ids": []}',
+     '{}'
+    );
+
+INSERT INTO games.games(id, name, alternative_names, short_descr, long_descr, genres, companies, platforms, media_assets, addl_artifacts, esrb_rating, igdb, refs) VALUES
+    (1000310,
+     'Little Monsters: Tell-Tale Tallulah in It Wasn''t Me!',
+     '{}',
+     '',
+     '',
+     '{1000000}',
+     '[
+       {"company": 1000058, "developer": false, "porting": false, "publisher": true, "supporting": false}
+     ]',
+     '{6}',
+     '{"cover": {"image_id": "01a2a552-c4ca-75c5-a214-6101ae541b88"}, "screenshots": []}',
+     null,
+     null,
+     '{"id": 1000310, "slug": "little-monsters-tell-tale-tallulah-in-it-wasnt-me", "similar_ids": []}',
+     '{}'
+    );

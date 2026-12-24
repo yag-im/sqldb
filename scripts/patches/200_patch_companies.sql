@@ -62,3 +62,5 @@ INSERT INTO games.companies(id, name) VALUES (1000054,'Ransom Publishing');
 INSERT INTO games.companies(id, name) VALUES (1000055,'CWK Gleerups utbildningscentrum');
 INSERT INTO games.companies(id, name) VALUES (1000056,'Smarty Pants Publishing');
 INSERT INTO games.companies(id, name) VALUES (1000057,'Erlandssen Media Publishing');
+--INSERT INTO games.companies(id, name) VALUES (78933,'Malmberg');
+INSERT INTO games.companies(id, name) VALUES (1000058,'Ransom Publishing');
